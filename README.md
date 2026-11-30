@@ -91,3 +91,12 @@
 ## 著作权、许可证声明和致谢
 
 - AI写的代码，也不知道它都抄了谁的代码，在此一并感谢了！
+
+
+## Code of Conduct
+
+This project and everyone participating in it is governed by our Code of Conduct.
+By participating, you are expected to uphold this code.
+
+Please report unacceptable behavior to the maintainers.
+Read the full text at [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
